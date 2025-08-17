@@ -1,0 +1,22 @@
+[toolchain]
+package_manager = "yarn"
+anchor_version = "0.31.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+username_registry = "9UHAk51cviBw8fQVCiDJLxteGfX8dBv3UJzrmd6sqNfU"
+tipping = "AEhNdBj1VasP2RfKKX8hswkQ1kg7J18ozuzso1cwMKoS"
+analytics = "5JxtoYkCJ5sGKqkmpaw86ryXYbeVS5gYZqx6MenSu7cm"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "/home/monti/.config/solana/devnet-wallet.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
